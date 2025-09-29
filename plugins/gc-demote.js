@@ -30,7 +30,7 @@ handler.help = ['*<@tag>*'].map((v) => 'demote ' + v);
 handler.tags = ['gc'];
 handler.command = /^(demote|quitarpoder|quitaradmin|quitarpija|degradar|quitarteta|quitartt|quitartta)$/i;
 handler.group = true;
-handler.admin = true;
+handler.admin = false;
 handler.botAdmin = true;
 handler.fail = null;
 export default handler;

@@ -32,6 +32,6 @@ let handler = async (m, { conn, text, participants }) => {
 handler.help = ['fantasmas']
 handler.tags = ['gc']
 handler.command = /^(fantasmas|sider)$/i
-handler.admin = true
+handler.admin = false
 handler.botAdmin = true
 export default handler

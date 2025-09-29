@@ -26,7 +26,7 @@ const handler = async (m, { conn, args, participants, usedPrefix, command }) => 
 handler.help = ['tagnum *<prefix>*'];
 handler.command = /^(tagnum|hidetagnum)$/i;
 handler.group = true;
-handler.admin = true;
+handler.admin = false;
 handler.fail = null;
 
 export default handler;

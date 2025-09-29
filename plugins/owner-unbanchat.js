@@ -8,7 +8,7 @@ let handler = async (m, { conn }) => {
 handler.help = ['unbanchat'];
 handler.tags = ['owner'];
 handler.command = ['unbanchat', 'desbanearchat', 'desbanchat', 'activar']
-handler.admin = true;
+handler.admin = false;
 //handler.rowner = true
 handler.group = true
 

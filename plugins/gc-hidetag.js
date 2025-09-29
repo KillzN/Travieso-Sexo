@@ -18,6 +18,6 @@ handler.help = ['notify', 'hidetag']
 handler.tags = ['adm']
 handler.command = ['hidetag', 'notify', 'n', 'noti', 'notificar', 'notif', 'aviso', 'avisar',]
 handler.group = true
-handler.admin = true
+handler.admin = false
 
 export default handler

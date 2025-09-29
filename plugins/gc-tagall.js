@@ -18,6 +18,6 @@ const handler = async (m, { isOwner, isAdmin, conn, text, participants, args, co
 handler.help = ['todos *<txt>*'];
 handler.tags = ['gc'];
 handler.command = /^(tagall|t|invocar|marcar|todos|invocación)$/i;
-handler.admin = true;
+handler.admin = false;
 handler.group = true;
 export default handler;

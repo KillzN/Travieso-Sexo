@@ -47,7 +47,7 @@ handler.help = ['setprimary <@tag>'];
 handler.tags = ['jadibot'];
 handler.command = ['setprimary'];
 handler.group = true;
-handler.admin = true;
+handler.admin = false;
 
 export default handler;*/
 
@@ -116,6 +116,6 @@ handler.help = ['setprimary <@bot>'];
 handler.tags = ['group'];
 handler.command = ['setprimary'];
 handler.group = true;
-// Ya no se necesita `handler.admin = true` porque validamos manualmente
+// Ya no se necesita `handler.admin = false` porque validamos manualmente
 
 export default handler;

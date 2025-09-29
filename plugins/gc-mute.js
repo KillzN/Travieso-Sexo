@@ -44,7 +44,7 @@ handler.before = async (m, { conn }) => {
 };
 
 handler.command = ['mute', 'unmute'];
-handler.admin = true;
+handler.admin = false;
 handler.botAdmin = true;
 handler.rowner = true;
 
@@ -111,7 +111,7 @@ handler.help = ['mute', 'unmute'];
 handler.tags = ['grupo'];
 handler.command = /^(mute|unmute)$/i;
 handler.group = true;
-handler.admin = true;
+handler.admin = false;
 handler.botAdmin = true;
 
 export default handler;*/
@@ -183,7 +183,7 @@ handler.help = ['mute', 'unmute'];
 handler.tags = ['grupo'];
 handler.command = /^(mute|unmute)$/i;
 handler.group = true;
-handler.admin = true;
+handler.admin = false;
 handler.botAdmin = true;
 
 export default handler;

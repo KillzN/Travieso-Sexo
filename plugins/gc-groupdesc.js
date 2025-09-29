@@ -18,7 +18,7 @@ handler.help = ['groupdesc <texto>'];
 handler.tags = ['grupo'];
 handler.command = ['gcdesc', 'gpdesc', 'groupdesc'];
 handler.group = true;
-handler.admin = true;
+handler.admin = false;
 handler.botAdmin = true;
 
 export default handler;

@@ -13,6 +13,6 @@ handler.help = ['setbye @user + texto']
 handler.tags = ['group']
 handler.command = ['setbye', 'despedida'] 
 handler.botAdmin = true
-handler.admin = true
+handler.admin = false
 handler.group = true
 export default handler

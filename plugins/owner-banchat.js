@@ -7,7 +7,7 @@ let handler = async (m) => {
 handler.help = ['banchat']
 handler.tags = ['owner']
 handler.command = /^banchat|desactivar|banearchat$/i
-handler.admin = true;
+handler.admin = false;
 //handler.rowner = true
 
 export default handler

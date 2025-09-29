@@ -12,6 +12,6 @@ handler.help = ['setkick @user + texto']
 handler.tags = ['group']
 handler.command = ['setkick', 'setremove'] 
 handler.botAdmin = true
-handler.admin = true
+handler.admin = false
 handler.group = true
 export default handler
