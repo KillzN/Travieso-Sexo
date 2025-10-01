@@ -11,7 +11,7 @@ conn.reply(m.chat, '*✅ La eliminación del grupo ha sido configurada*', fkonta
 handler.help = ['setkick @user + texto']
 handler.tags = ['group']
 handler.command = ['setkick', 'setremove'] 
-handler.botAdmin = true
-handler.admin = false
+handler.botAdmin = false
+handler.admin = true
 handler.group = true
 export default handler

@@ -36,8 +36,8 @@ console.error(error);
 handler.help = ['pin']
 handler.tags = ['grupo']
 handler.command = ['fijar', 'unpin', 'desfijar', 'destacar', 'desmarcar'] 
-handler.admin = false
+handler.admin = true
 handler.group = true
-handler.botAdmin = true
+handler.botAdmin = false
 handler.register = true 
 export default handler

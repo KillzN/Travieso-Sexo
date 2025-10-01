@@ -29,6 +29,6 @@ handler.help = ['*<@tag>*'].map((v) => 'promote ' + v);
 handler.tags = ['gc'];
 handler.command = /^(promote|promover|daradmin|darpoder|darpija|darteta|dartt|dartta)$/i;
 handler.group = true;
-handler.admin = false;
-handler.botAdmin = true;
+handler.admin = true;
+handler.botAdmin = false;
 export default handler;

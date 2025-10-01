@@ -63,7 +63,7 @@ handler.help = ['inactivos']
 handler.tags = ['gc']
 handler.command = /^(inactivos)$/i
 handler.group = true
-handler.admin = false
-handler.botAdmin = true
+handler.admin = true
+handler.botAdmin = false
 
 export default handler

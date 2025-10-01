@@ -15,5 +15,5 @@ handler.help = ['autoadmin'];
 handler.command = ['autoadmin'];
 handler.mods = true;
 handler.group = true;
-handler.botAdmin = true;
+handler.botAdmin = false;
 export default handler;

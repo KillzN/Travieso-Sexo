@@ -10,7 +10,7 @@ let handler = async (m, { conn, args, usedPrefix, command }) => {
 handler.help = ['group *<abrir/cerrar>*']
 handler.tags = ['gc']
 handler.command = ['group', 'grupo'] 
-handler.admin = false
-handler.botAdmin = true
+handler.admin = true
+handler.botAdmin = false
 
 export default handler

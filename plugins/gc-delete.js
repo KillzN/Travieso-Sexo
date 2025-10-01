@@ -12,7 +12,7 @@ return conn.sendMessage(m.chat, { delete: m.quoted.vM.key })
 handler.help = ['delete']
 handler.tags = ['gc']
 handler.command = /^del(ete)?$/i
-handler.admin = false
-handler.botAdmin = true
+handler.admin = true
+handler.botAdmin = false
 
 export default handler

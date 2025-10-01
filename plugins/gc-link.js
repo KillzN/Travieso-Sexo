@@ -10,6 +10,6 @@ handler.tags = ['gc']
 handler.command = ['link','linkgroup', 'grouplink', 'gclink']
 
 handler.group = true
-handler.botAdmin = true
+handler.botAdmin = false
 
 export default handler

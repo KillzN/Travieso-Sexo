@@ -13,7 +13,7 @@ handler.help = ['add *<numero>*']
 handler.tags = ['gc']
 handler.command = ['add', 'invite', 'invitar']
 handler.group = true
-handler.admin = false
-handler.botAdmin = true
+handler.admin = true
+handler.botAdmin = false
 
 export default handler

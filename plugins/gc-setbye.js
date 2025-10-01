@@ -12,7 +12,7 @@ conn.reply(m.chat, `*✅ La Despedida del grupo ha sido configurada*`, fkontak, 
 handler.help = ['setbye @user + texto']
 handler.tags = ['group']
 handler.command = ['setbye', 'despedida'] 
-handler.botAdmin = true
-handler.admin = false
+handler.botAdmin = false
+handler.admin = true
 handler.group = true
 export default handler

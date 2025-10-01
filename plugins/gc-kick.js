@@ -31,8 +31,8 @@ m.reply(`*🌵 El participante @${user.split('@')[0]} fue eliminado.*`, m.chat, 
 handler.help = ['kick *<@tag>*']
 handler.tags = ['gc']
 handler.command = ['kick', 'expulsar', 'ban', 'rip', 'sacar', 'remove'] 
-handler.admin = false
+handler.admin = true
 handler.group = true
-handler.botAdmin = true
+handler.botAdmin = false
 
 export default handler

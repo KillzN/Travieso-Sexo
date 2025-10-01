@@ -50,7 +50,7 @@ handler.help = ['ruletaban']
 handler.tags = ['fun']
 handler.command = /^(ruletaban|rban)$/i;
 handler.group = true;
-handler.botAdmin = true;
-handler.admin = false;
+handler.botAdmin = false;
+handler.admin = true;
 
 export default handler;*/
